@@ -5,6 +5,7 @@ All started with ETHEREUM
 WHAT IS A BLOCKCHAIN?
 
 A blockchain is a public database that is updated and shared across many computers in a network.
+
 区块链是一个公共数据库，它可以在在一个网络中的通过许多不同的计算机进行更新和共享。
 
 "Block" refers to the fact that data and state are stored in sequential batches or "blocks". If you send ETH to someone else, the transaction data needs to be added to a block for it to be successful.
