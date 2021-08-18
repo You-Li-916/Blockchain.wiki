@@ -2,7 +2,7 @@ Welcome to the Blockchain wiki!
 
 ### All started with ETHEREUM
 
-##  WHAT IS A BLOCKCHAIN?
+. ##  WHAT IS A BLOCKCHAIN?
 
 A blockchain is a public database that is updated and shared across many computers in a network.
 
@@ -14,3 +14,12 @@ A blockchain is a public database that is updated and shared across many compute
 "Chain" refers to the fact that each block cryptographically references its parent. A block's data cannot be changed without changing all subsequent blocks, which would require the consensus of the entire network.
 
 "区块 "指的是数据和状态按顺序分批或 "分区块 "存储。如果你向别人发送ETH，交易数据需要被添加到一个区块中才能成功。
+"链 "指的是每个区块都以加密方式指向它的上一个区块。一个区块的数据不能在不改变整个序列的区块的情况下被改变，因此改变数据需要改变整个网络的共识。
+
+Each new block and the chain as a whole must be agreed upon by every computer in the network. These computers are known as "nodes". This is so everyone has the same data. To accomplish this distributed agreement, blockchains need a consensus mechanism.
+
+
+
+
+
+
