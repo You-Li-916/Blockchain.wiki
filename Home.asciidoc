@@ -37,6 +37,7 @@ So to summarise, when you send ETH to someone, the transaction must be mined and
 因此，概括地说，当你向某人发送ETH时，该交易必须被开采并包含在一个新的区块中。然后，更新的状态将与整个网络共享。
 
 Extended Learning:
+
 https://andersbrownworth.com/blockchain/
 
 https://eth.build/
@@ -54,6 +55,7 @@ Requests for computation are called transaction requests; the record of all tran
 Cryptographic mechanisms ensure that once transactions are verified as valid and added to the blockchain, they can’t be tampered with later; the same mechanisms also ensure that all transactions are signed and executed with appropriate “permissions” (no one should be able to send digital assets from Alice’s account, except for Alice herself).
 
 
+## WHAT IS ETHER?
 
 
 
