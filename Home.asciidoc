@@ -1,8 +1,12 @@
-Welcome to the Blockchain wiki!
+---
+title: Intro to Ethereum
+description: A dapp developer's introduction to the core concepts of Ethereum.
+lang: en
+sidebar: true
+---
 
-### All started with ETHEREUM
 
-##  . WHAT IS A BLOCKCHAIN?
+## What is a blockchain? {#what-is-a-blockchain}
 
 A blockchain is a public database that is updated and shared across many computers in a network.
 
@@ -18,6 +22,36 @@ A blockchain is a public database that is updated and shared across many compute
 
 Each new block and the chain as a whole must be agreed upon by every computer in the network. These computers are known as "nodes". This is so everyone has the same data. To accomplish this distributed agreement, blockchains need a consensus mechanism.
 
+每个新的区块和整个链都必须得到网络中每台计算机的同意。这些计算机被称为 "节点"。这是为了让每个人都拥有相同的数据。为了完成这种分布式协议，区块链需要一个共识机制。
+
+Ethereum currently uses a proof-of-work consensus mechanism. This means that anyone who wants to add new blocks to the chain must solve a difficult puzzle that requires a lot of computing power. Solving the puzzle "proves" that you have spent the computational resources. Doing this is known as mining. Mining is typically brute force trial and error but adding a block successfully is rewarded in ETH.
+
+以太坊目前使用的是工作证明的共识机制。这意味着，任何想在链上添加新区块的人都必须解决一个需要大量计算能力的难题。解开这个谜题就能 "证明 "你已经花费了这些计算资源。这样做被称为采矿。挖矿是典型的蛮力试错，但如果成功揭开了这个谜题就会添加一个区块并且会得到ETH的奖励。
+
+New blocks are broadcasted to the nodes in the network, checked and verified, thus updating the state of the blockchain for everyone.
+
+新的区块被广播给网络中的节点，进行检查和验证，从而为每个人更新区块链的状态。
+
+So to summarise, when you send ETH to someone, the transaction must be mined and included in a new block. The updated state is then shared with the entire network.
+
+因此，概括地说，当你向某人发送ETH时，该交易必须被开采并包含在一个新的区块中。然后，更新的状态将与整个网络共享。
+
+Extended Learning:
+https://andersbrownworth.com/blockchain/
+
+https://eth.build/
+
+##  WHAT IS ETHEREUM?
+
+In the Ethereum universe, there is a single, canonical computer (called the Ethereum Virtual Machine, or EVM) whose state everyone on the Ethereum network agrees on. Everyone who participates in the Ethereum network (every Ethereum node) keeps a copy of the state of this computer. Additionally, any participant can broadcast a request for this computer to perform arbitrary computation. Whenever such a request is broadcast, other participants on the network verify, validate, and carry out (“execute”) the computation. This causes a state change in the EVM, which is committed and propagated throughout the entire network.
+
+在以太坊宇宙中，有一个单一的、规范的计算机（称为以太坊虚拟机，或EVM），以太坊网络上的每个人都同意其状态。每个参与以太坊网络的人（每个以太坊节点）都保留着这个计算机的状态副本。此外，任何参与者都可以为这台计算机广播一个请求，以执行任意的计算。每当这样的请求被广播，网络上的其他参与者就会验证、确认并执行该计算。这将导致EVM的状态变化，并在整个网络中被提交和传播。
+
+Requests for computation are called transaction requests; the record of all transactions as well as the EVM’s present state is stored in the blockchain, which in turn is stored and agreed upon by all nodes.
+
+对计算的请求被称为交易请求；所有交易的记录以及EVM的当前状态都存储在区块链中，而区块链又是由所有节点存储和商定的。
+
+Cryptographic mechanisms ensure that once transactions are verified as valid and added to the blockchain, they can’t be tampered with later; the same mechanisms also ensure that all transactions are signed and executed with appropriate “permissions” (no one should be able to send digital assets from Alice’s account, except for Alice herself).
 
 
 
