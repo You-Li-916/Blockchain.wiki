@@ -1,8 +1,8 @@
 Welcome to the Blockchain wiki!
 
-### **All started with ETHEREUM**
+### All started with ETHEREUM
 
-##  **WHAT IS A BLOCKCHAIN?**
+##  ``````WHAT IS A BLOCKCHAIN?
 
 A blockchain is a public database that is updated and shared across many computers in a network.
 
